@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "ReplyHer Cross-Cultural Messaging Signals & AI Hand-Back Safety Benchmark"
+message: "If you use or reference this dataset, please cite it as below."
+type: dataset
+authors:
+  - name: "ReplyHer Editorial & Pragmatics Team"
+    website: "https://replyher.com/"
+version: "1.0"
+date-released: "2026-12-20"
+license: CC-BY-4.0
+url: "https://replyher.com/en-US/guides/cross-cultural-chat-signals-benchmark.html"
+keywords:
+  - cross-cultural pragmatics
+  - messaging signals
+  - read receipts
+  - human-in-the-loop AI
